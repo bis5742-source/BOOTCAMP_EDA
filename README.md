@@ -1,0 +1,3 @@
+# BOOTCAMP EDA STUDY
+EDA STUDY FROM DATA BOOTCAMP CLASS
+Brooke and Lujun worked on this
